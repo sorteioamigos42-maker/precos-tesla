@@ -196,7 +196,7 @@
     "titulo": "Tesla Model 3 (PiscaPisca)",
     "link": "https://www.piscapisca.pt/carros/usados/tesla-model-3-standard-range-eletrico/DDwpa",
     "preco": "29 800 €",
-    "km": "49 500 km",
+    "km": "51 500 km",
     "ano": "2023"
   },
   "PP_8rAdR": {
@@ -253,6 +253,14 @@
     "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-tra-o-traseira-ID8Q1l9m.html",
     "preco": "30 000 €",
     "km": "28 400 km",
+    "ano": "2023"
+  },
+  "SV_8Q1tlJ": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model 3 Standard Range Plus RWD",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-standard-range-plus-rwd-ID8Q1tlJ.html",
+    "preco": "29 990 €",
+    "km": "58 095 km",
     "ano": "2023"
   }
 }
