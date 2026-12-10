@@ -270,5 +270,53 @@
     "preco": "29 997 €",
     "km": "78 000 km",
     "ano": "2023"
+  },
+  "SV_8Q1uJE": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model 3",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ID8Q1uJE.html",
+    "preco": "29 990 €",
+    "km": "99 000 km",
+    "ano": "2023"
+  },
+  "SV_8Q1uBJ": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model 3 Standard Range Plus RWD",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-standard-range-plus-rwd-ID8Q1uBJ.html",
+    "preco": "28 990 €",
+    "km": "50 000 km",
+    "ano": "2022"
+  },
+  "SV_8Q1hOX": {
+    "site": "Standvirtual",
+    "titulo": "Cupra Born 58 kWh",
+    "link": "https://www.standvirtual.com/carros/anuncio/cupra-born-58-kwh-ID8Q1hOX.html",
+    "preco": "25 990 €",
+    "km": "34 000 km",
+    "ano": "2022"
+  },
+  "SV_8Q1lX6": {
+    "site": "Standvirtual",
+    "titulo": "BYD Atto 3 60.48 kWh Comfort",
+    "link": "https://www.standvirtual.com/carros/anuncio/byd-atto-3-60-48-kwh-comfort-ID8Q1lX6.html",
+    "preco": "29 750 €",
+    "km": "17 000 km",
+    "ano": "2024"
+  },
+  "SV_8Q0wEy": {
+    "site": "Standvirtual",
+    "titulo": "Renault Clio 1.0 TCe Techno",
+    "link": "https://www.standvirtual.com/carros/anuncio/renault-clio-1-0-tce-techno-ID8Q0wEy.html",
+    "preco": "11 990 €",
+    "km": "99 000 km",
+    "ano": "2022"
+  },
+  "SV_8Q0MOx": {
+    "site": "Standvirtual",
+    "titulo": "Renault Captur 1.6 E-Tech Full Hybrid Techno",
+    "link": "https://www.standvirtual.com/carros/anuncio/renault-captur-1-6-e-tech-full-hybrid-techno-ID8Q0MOx.html",
+    "preco": "16 990 €",
+    "km": "90 000 km",
+    "ano": "2022"
   }
 }
