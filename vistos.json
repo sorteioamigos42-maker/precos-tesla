@@ -51,7 +51,7 @@
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Standard RWD",
     "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-standard-rwd-ID8Q0TJx.html",
-    "preco": "29 000 €",
+    "preco": "28 000 €",
     "km": "37 975 km",
     "ano": "2023"
   },
@@ -318,5 +318,13 @@
     "preco": "16 990 €",
     "km": "90 000 km",
     "ano": "2022"
+  },
+  "SV_8Q1q7G": {
+    "site": "Standvirtual",
+    "titulo": "Peugeot e-2008 50 kWh Allure",
+    "link": "https://www.standvirtual.com/carros/anuncio/peugeot-e-2008-50-kwh-allure-ID8Q1q7G.html",
+    "preco": "19 990 €",
+    "km": "55 000 km",
+    "ano": "2023"
   }
 }
