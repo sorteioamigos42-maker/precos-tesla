@@ -326,5 +326,21 @@
     "preco": "19 990 €",
     "km": "55 000 km",
     "ano": "2023"
+  },
+  "SV_8Q1liY": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model 3 Long-Range RWD",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-rwd-ID8Q1liY.html",
+    "preco": "29 990 €",
+    "km": "84 000 km",
+    "ano": "2023"
+  },
+  "PP_Eg5aZ": {
+    "site": "PiscaPisca",
+    "titulo": "Tesla Model 3 (PiscaPisca)",
+    "link": "https://www.piscapisca.pt/carros/usados/tesla-model-3-eletrico/Eg5aZ",
+    "preco": "29 990 €",
+    "km": "84 000 km",
+    "ano": "2023"
   }
 }
