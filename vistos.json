@@ -35,7 +35,7 @@
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Standard RWD",
     "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-standard-rwd-ID8Q1fOx.html",
-    "preco": "29 000 €",
+    "preco": "28 500 €",
     "km": "78 648 km",
     "ano": "2023"
   },
@@ -342,5 +342,13 @@
     "preco": "29 990 €",
     "km": "84 000 km",
     "ano": "2023"
+  },
+  "SV_8Q0Y11": {
+    "site": "Standvirtual",
+    "titulo": "Audi A1",
+    "link": "https://www.standvirtual.com/carros/anuncio/audi-a1-ID8Q0Y11.html",
+    "preco": "18 995 €",
+    "km": "37 000 km",
+    "ano": "2022"
   }
 }
