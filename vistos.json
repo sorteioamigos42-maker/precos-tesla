@@ -330,7 +330,7 @@
   "SV_8Q1liY": {
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Long-Range RWD",
-    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-rwd-ID8Q1liY.html",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-long-range-rwd-ID8Q1liY.html",
     "preco": "29 990 €",
     "km": "84 000 km",
     "ano": "2023"
@@ -406,5 +406,13 @@
     "preco": "26 990 €",
     "km": "51 000 km",
     "ano": "2023"
+  },
+  "SV_8Q1uWm": {
+    "site": "Standvirtual",
+    "titulo": "Peugeot E-3008 73 kWh Allure",
+    "link": "https://www.standvirtual.com/carros/anuncio/peugeot-e-3008-73-kwh-allure-ID8Q1uWm.html",
+    "preco": "35 990 €",
+    "km": "8 000 km",
+    "ano": "2025"
   }
 }
