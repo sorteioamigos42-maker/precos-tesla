@@ -358,5 +358,45 @@
     "preco": "28 990 €",
     "km": "97 956 km",
     "ano": "2023"
+  },
+  "SV_8Q1uWw": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model 3 Long-Range Dual Motor AWD",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-long-range-dual-motor-awd-ID8Q1uWw.html",
+    "preco": "24 990 €",
+    "km": "020 130 000 km",
+    "ano": "2020"
+  },
+  "SV_8Q1uWa": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model Y Standard",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-y-standard-ID8Q1uWa.html",
+    "preco": "31 990 €",
+    "km": "84 000 km",
+    "ano": "2023"
+  },
+  "SV_8Q1uWf": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model Y Long Range Dual Motor AWD",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-y-long-range-dual-motor-awd-ID8Q1uWf.html",
+    "preco": "33 990 €",
+    "km": "023 102 000 km",
+    "ano": "2023"
+  },
+  "SV_8Q1uWi": {
+    "site": "Standvirtual",
+    "titulo": "Smart Smart #1 66 kWh Brabus AWD",
+    "link": "https://www.standvirtual.com/carros/anuncio/smart-smart-1-66-kwh-brabus-awd-ID8Q1uWi.html",
+    "preco": "31 990 €",
+    "km": "50 000 km",
+    "ano": "2023"
+  },
+  "SV_8Q1uWp": {
+    "site": "Standvirtual",
+    "titulo": "BYD Atto 3 60.48 kWh Comfort",
+    "link": "https://www.standvirtual.com/carros/anuncio/byd-atto-3-60-48-kwh-comfort-ID8Q1uWp.html",
+    "preco": "28 990 €",
+    "km": "14 000 km",
+    "ano": "2023"
   }
 }
