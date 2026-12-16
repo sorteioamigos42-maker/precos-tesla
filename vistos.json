@@ -291,7 +291,7 @@
     "site": "Standvirtual",
     "titulo": "Cupra Born 58 kWh",
     "link": "https://www.standvirtual.com/carros/anuncio/cupra-born-58-kwh-ID8Q1hOX.html",
-    "preco": "25 990 €",
+    "preco": "24 950 €",
     "km": "34 000 km",
     "ano": "2022"
   },
@@ -299,7 +299,7 @@
     "site": "Standvirtual",
     "titulo": "BYD Atto 3 60.48 kWh Comfort",
     "link": "https://www.standvirtual.com/carros/anuncio/byd-atto-3-60-48-kwh-comfort-ID8Q1lX6.html",
-    "preco": "29 750 €",
+    "preco": "28 750 €",
     "km": "17 000 km",
     "ano": "2024"
   },
@@ -330,8 +330,8 @@
   "SV_8Q1liY": {
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Long-Range RWD",
-    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-long-range-rwd-ID8Q1liY.html",
-    "preco": "29 990 €",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-rwd-ID8Q1liY.html",
+    "preco": "30 990 €",
     "km": "84 000 km",
     "ano": "2023"
   },
@@ -427,6 +427,14 @@
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Long Range RWD",
     "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-rwd-ID8Q1vee.html",
+    "preco": "28 900 €",
+    "km": "74 732 km",
+    "ano": "2023"
+  },
+  "PP_bWvYE": {
+    "site": "PiscaPisca",
+    "titulo": "Tesla Model 3 (PiscaPisca)",
+    "link": "https://www.piscapisca.pt/carros/usados/tesla-model-3-eletrico/bWvYE",
     "preco": "28 900 €",
     "km": "74 732 km",
     "ano": "2023"
