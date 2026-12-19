@@ -299,7 +299,7 @@
     "site": "Standvirtual",
     "titulo": "BYD Atto 3 60.48 kWh Comfort",
     "link": "https://www.standvirtual.com/carros/anuncio/byd-atto-3-60-48-kwh-comfort-ID8Q1lX6.html",
-    "preco": "28 750 €",
+    "preco": "29 750 €",
     "km": "17 000 km",
     "ano": "2024"
   },
@@ -330,8 +330,8 @@
   "SV_8Q1liY": {
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Long-Range RWD",
-    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-long-range-rwd-ID8Q1liY.html",
-    "preco": "29 990 €",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-rwd-ID8Q1liY.html",
+    "preco": "30 990 €",
     "km": "84 000 km",
     "ano": "2023"
   },
@@ -462,5 +462,13 @@
     "preco": "23 990 €",
     "km": "52 000 km",
     "ano": "2023"
+  },
+  "SV_8Q0Ods": {
+    "site": "Standvirtual",
+    "titulo": "Peugeot 308 1.2 PureTech Allure EAT8",
+    "link": "https://www.standvirtual.com/carros/anuncio/peugeot-308-1-2-puretech-allure-eat8-ID8Q0Ods.html",
+    "preco": "13 990 €",
+    "km": "99 000 km",
+    "ano": "2020"
   }
 }
