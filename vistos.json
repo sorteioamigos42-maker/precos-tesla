@@ -274,7 +274,7 @@
   "SV_8Q1uJE": {
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Long Range Tração Integral",
-    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-tra-o-integral-ID8Q1uJE.html",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-long-range-trao-integral-ID8Q1uJE.html",
     "preco": "29 990 €",
     "km": "99 000 km",
     "ano": "2023"
@@ -494,5 +494,13 @@
     "preco": "30 995 €",
     "km": "29 834 km",
     "ano": "2023"
+  },
+  "SV_8Q1yGl": {
+    "site": "Standvirtual",
+    "titulo": "MG MG4 51 kWh Standard",
+    "link": "https://www.standvirtual.com/carros/anuncio/mg-mg4-51-kwh-standard-ID8Q1yGl.html",
+    "preco": "21 990 €",
+    "km": "26 000 km",
+    "ano": "2024"
   }
 }
