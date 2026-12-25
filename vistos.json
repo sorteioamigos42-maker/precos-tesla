@@ -330,8 +330,8 @@
   "SV_8Q1liY": {
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Long-Range RWD",
-    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-long-range-rwd-ID8Q1liY.html",
-    "preco": "29 990 €",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-long-range-rwd-ID8Q1liY.html",
+    "preco": "30 990 €",
     "km": "84 000 km",
     "ano": "2023"
   },
@@ -491,7 +491,7 @@
     "site": "Standvirtual",
     "titulo": "Tesla Model 3 Tração Traseira",
     "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-tra-o-traseira-ID8Q0NcJ.html",
-    "preco": "30 995 €",
+    "preco": "29 495 €",
     "km": "29 834 km",
     "ano": "2023"
   },
@@ -517,6 +517,14 @@
     "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-standard-range-plus-rwd-ID8Q1z6a.html",
     "preco": "29 900 €",
     "km": "81 000 km",
+    "ano": "2023"
+  },
+  "SV_8Q1zaW": {
+    "site": "Standvirtual",
+    "titulo": "Tesla Model 3 Tração Traseira",
+    "link": "https://www.standvirtual.com/carros/anuncio/tesla-model-3-ver-tra-o-traseira-ID8Q1zaW.html",
+    "preco": "28 900 €",
+    "km": "79 000 km",
     "ano": "2023"
   }
 }
